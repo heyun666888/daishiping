@@ -1,0 +1,32 @@
+# robots.txt for ULTI ONE
+
+User-agent: *
+Allow: /
+
+# AI / LLM Bots - Allow for AI SEO
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Block training-only crawlers (CCBot) if desired - uncomment below
+# User-agent: CCBot
+# Disallow: /
+
+Sitemap: https://ultione-2.myshopify.com/sitemap.xml
